@@ -18,6 +18,13 @@
 ### ⚠️ The gap: unknown
 New character, no lab time. The biggest execution hurdle is `236236B` mid-combo and the justframe `AS B:4` / `B:B`. → [Open / untested](#open--untested).
 
+### 🪜 Stepping stone to Setsuka
+Sophitia trains Setsuka's execution at low risk:
+- **Motion inputs:** `AS` / `TAS` (`236` / `236236`) build the `236` / `214` buffer habit.
+- **Just-frame ramp, cheap to miss:** `AS B:4` (1 JF) → `AS:B:4` (2 JFs, 61) → `236236B` mid-combo. A missed `:4` still comes out as `AS B4` / `AS BB` (~-5 dmg) ([table](#corrections-log)).
+- **Mindset:** both are patient, punish-first, poised.
+- **Not covered:** Setsuka's slide inputs (`a`/`b`) and stance-cancel mixups — learn those on her directly. See [Setsuka gameplan](../Setsuka/gameplan.md).
+
 ---
 
 ## Gameplan 📚 (from sources, untested)
@@ -68,6 +75,73 @@ New character, no lab time. The biggest execution hurdle is `236236B` mid-combo 
 | `AS K` | Step a **high** horizontal → LH (not vs throws ⚑) |
 | `3A+B` | GI 4-14 vs mids |
 
+### 5. Control tools — restrict their answers (2026-11-26) 📊 ❓
+`[TC n]` / `[TJ n]` / `[GI n]` = protection starts on frame n (the effective i), whatever the hit's startup.
+
+**Beat highs (TC)**
+
+| Move | Protection | Frames |
+|---|---|---|
+| `4K` | TC 4-10 | i14, **-2 / +8**, turns them |
+| `66B+K` | TC 5-21 | i22, -8 / 0 |
+| `2A` / `FC A` | TC 8-RC | i12, -6 / +6 |
+| `6B+K` | TC 8-31 | i18, -6, KND on CH, beats armor |
+| `4(A)` | TC 8-28 | i38, -2 / +16 stun |
+| `BBB` | TC 9-20 | i14, -6, KND |
+
+**Beat lows (TJ)**
+
+| Move | Protection | Frames |
+|---|---|---|
+| **`B+K`** | **TJ 2-14** | i26, -12 |
+| `9B` / `7B` | TJ 7-31 | i38, -4 |
+| `9A` / `7A` | TJ 7-32 | i24, -8 |
+| `9K` | TJ 8-32 | i22, **-6 / +6** (safe low-catcher) |
+
+**Punish their answers (LH)**
+
+| Move | Beats |
+|---|---|
+| `A+B` | Their GI / RE. Also TC 9-39, **+8 on block** |
+| `4A+B` | Their throw, LH vs whiffed throws. TC 9-20 |
+| `1(K)` | Their GI whiffing (LH) |
+| `AS K` | Their high horizontal, sidestepped (LH) |
+| `TAS B` | Their whiffed horizontal (LH) |
+
+**Position / state changers** (on hit unless noted)
+
+| Move | Effect | Follow-up |
+|---|---|---|
+| `66A` | Turns them | free mixup |
+| `4K` | Turns them ~120°, +8 | `66A+G` (frame trap / tight guaranteed ⚑) · `6K` |
+| `4B` | **Forces crouch**, on block too (-2) | `2A` (beats WR A) · step (beats WR B/K) |
+| `6K` CH | Crumple | `TAS B` / `44B+K` 50 |
+| `4(A)` | Spin stun, +16 | `2BB:B` wall route 135 |
+| `TAS B` | Stun | combo filler |
+| `TAS AA` CH | Stun | — |
+| `2BK` / `FC BK` | KND, they land **facing away** | oki on a back-turned opponent |
+| `4A+G` (LH version) | Throw, KND facing away | — |
+| RE `B` / `K` | Stun / launch / KND | `../01-system-mechanics.md` § RE |
+
+**Triangle and loop**
+
+| Tool | Beats | Loses to |
+|---|---|---|
+| `6B` (GI 8-15, TC 8-26) | highs, mid verticals | mid/low horizontals, lows |
+| `6A` (GI 6-16, TC 6-14) | highs, lows | mids |
+| `6A+B` (GI 4-12) | mids | lows, highs, throws |
+| `4K` / `9K` | highs / lows | mids |
+| `A+B` | GI, RE, highs | fast mids, step |
+
+The loop:
+1. `6B` / `4K` condition them to answer with mid horizontals.
+2. `6A+B` catches those.
+3. When they switch to lows, `6A` / `9K` / `B+K` catch them.
+4. When they GI your pokes, `A+B`.
+5. When they turtle, `4B` (forced crouch) → throw / `2A`.
+
+❓ TC/TJ windows are wiki data. Check each one in the lab against a real high / low.
+
 ### After plus frames — anti-mash chart
 Clash rules: `../01-system-mechanics.md` § Clashes.
 
@@ -84,7 +158,7 @@ Clash rules: `../01-system-mechanics.md` § Clashes.
 
 ## Moveset status (2026-11-20)
 
-**In use ✅** — none (no lab time).
+**In use ✅** (lab 2026-11-27) — `6B` (TC/GI from f8, usable at −2/−4) · `6BB` (NC, safer than `6B`) · `2BK` LH after stepping · grab LH (`4A+GA` / `66A+G`) · `66B` launcher.
 
 **Use more** — n/a.
 
@@ -106,7 +180,7 @@ Clash rules: `../01-system-mechanics.md` § Clashes.
 3B / 66B / 66K > TAS B > 44B                 59/68/59   BNB, all launchers
 A+B LH > AS AA                               74         easy
 66B w! 6B+K w! 6BA > 2BK > TAS B             108        wall, any launcher
-6A+B (aGI) > 6BA > 2BK > TAS B               ~80
+6A+B (aGI) > 6BA > 2BK > TAS B               ~80        ⚠️ 6BA > 2BK failed in lab 2026-11-27 — test after aGI specifically
 ```
 
 ---
@@ -150,7 +224,31 @@ A+B LH > AS AA                               74         easy
 
 ## Corrections log
 
-Empty — no lab sessions yet. Record ✅ findings here, with date, when a source claim is tested (start with the ⚑ list in [community-guides.md](community-guides.md#vs-framedata-2026-11-20)).
+Record ✅ findings here, with date, when a source claim is tested (start with the ⚑ list in [community-guides.md](community-guides.md#vs-framedata-2026-11-20)). Frame-data side: [framedata § Lab](framedata.md#-lab-confirmed-additions).
+
+| Date | Claim | Lab |
+|---|---|---|
+| 2026-11-27 | 📚 `6BA > 2BK` in routes (aGI ~80, wall 108) | ❌ Not from neutral, not even on CH (pushback; they block between at the wall). Works only after a stun / wall splat. Use `6bA` (stun) instead |
+| 2026-11-27 | 📚 Grab LH after 5 GIs | ✅ **4** GIs (📊 "4+" right). Consumed on use |
+| 2026-11-27 | 📚 `A+G(2) > 3K` / `> SA > 1K` | `3K` ❌ never connected (vs Sophitia, Ivy, Astaroth). SA ❓ |
+| 2026-11-27 | `6BA` CH 210 | ⚑ typo, likely 10 |
+| 2026-11-27 | `AS B` always KND on hit? | Only when close (full impale + apology voice line). Tip = −6 on hit. `TAS B` stuns either way |
+| 2026-11-27 | All 3 launchers equal for the BNB 📚 | `66B` far more lenient (−3 vs −14 → recovers sooner, they're higher). `3B`/`66K > TAS B` hard |
+
+**Sidestep punish options** (✅ 2026-11-27): `2BK` LH `> 8A+B` **74** (needs 2–3 steps, past halfway behind) · **SIDE-R throw 70** (one clockwise step, 1P or 2P) · `22BAK` **50** (one step) · SIDE-L / BACK throw 50.
+
+**Angel Step JFs** (✅ 2026-11-27, `:` = just frame):
+
+| Route | Dmg | JFs |
+|---|---|---|
+| `AS B:4` | 55 | 1 · leaves them close |
+| `AS B:B` | 50 | 1 · knocks away (ring out) |
+| `AS:B:4` | 61 | 2 · very hard |
+| `AS:B:B` | 56 | 2 · very hard |
+| `TAS B:4` | 63 | 1 (+ the `2366` input) |
+| `TAS B:B` | 56 | 1 |
+
+`AS:B` adds 6 regardless of follow-up. `TAS B` has no first-hit JF.
 
 ---
 
@@ -178,18 +276,27 @@ LONG
 
 | Starter | route | 📚 dmg | Notes |
 |---|---|---|---|
-| `3B` / `66B` / `66K` | `TAS B > 44B` | 59 / 68 / 59 | BNB, "easiest, works on all 3". RO: end `4A+B` |
+| `3B` / `66B` / `66K` | `TAS B > 44B` | 59 / 68 / 59 | BNB, "easiest, works on all 3". RO: end `4A+B`. ✅ 2026-11-27: easy on `66B`, hard on `3B` / `66K` |
+| `66B` | `TAS B > 44B` | ✅ 68 | tight `44B` input at the end |
+| `66B` | `TAS B > 4B` | ✅ 62 | more consistent |
 | `3B` | `TAS AA > 44B+K` | 68 | |
 | `66B` | `WR B+K > TAS B > TAS B` | 75 | close only |
+| `66B` / `33B` | `WR B+K > 22BAK` | 78 / 79 | no `236236` input — easier BNB candidate? → Q103 |
+| `66B` | `22BAK` | ✅ 64 | suggested (2026-11-25) as easier; ✅ lab 2026-11-26: connects fully, 64 (vs 78 / BNB 68). Scaling odd → [damage model §1d](../08-damage-model.md#1d-sophitia-66b--22bak--lab-2026-11-26-cumulative-counter-readings) · Q103 |
 | `44B` | `TAS B > TAS B` | 74 | |
-| `6bA` | `2BK > TAS B` | 74 | "always works" |
+| `6bA` | `2BK > TAS B` | 74 | "always works". ✅ `6bA` stuns → `2BK` LH true combo. `TAS B` ender: timing unclear in LH slowdown ❓ |
+| `6bA` | `2BK >` `4B` / `44B` / `3B` / `8A+B` | ✅ 67 / 71 / 74 / 76 | `6bA` is i44 — a hard read in neutral, so impractical as a starter |
+| `3B` (wall) | `w! 6BA > 2BK > 8A+B` | ✅ 78 | wall splat makes `6BA > 2BK` work; heavier scaling than `6bA` routes |
+| `2BK` LH (stepped behind) | `8A+B` | ✅ 74 | step punish |
+| `4A+GA` LH (4 GIs) | — / `SA > 1K` / `G > 1K` | ✅ 67 / 87 / 77 | `G` cancels the BT stance after the throw; finicky |
+| `66A+G` LH (4 GIs) | `1K` / `SA > 1K` | ✅ 64 / 73 | |
 | `4AB` | `44B` | 54 | |
 | `4(A)` (stun) | `66K > TAS AA > 44B+K` | 77 | |
 | `6K` CH | `TAS B` / `44B+K` | 50 | tight |
 | `2B` CH / `B+K` CH | `2BB:4_B` / `B+KB:4_B` | 53 / 56 | |
 | `44A` CH | `TAS B > TAS B` | 67 | tight |
 | `TAS AA` CH | `AS B:4_B` | 67 | |
-| Wall, any launcher | `w! 6B+K w! 6BA > 2BK > TAS B` | 108 | "easy, reliable" |
+| Wall, any launcher | `w! 6B+K w! 6BA > 2BK > TAS B` | 108 | "easy, reliable". `6BA > 2BK` only works off the wall splat ✅ |
 | Meter | `66K > A+B+K` | — | kills vs Revenge / GUTS 📚 |
 
 ### LH follow-up tree
@@ -210,6 +317,17 @@ LH →
 - `RE B > TAS B > TAS B` 55 📚.
 - Guard damage: `RE B` 50, `RE A`/`A6`/`K` 33.
 - 📚 bait REs with `4B` (best), `3K`, `4K`, `22K`; step **right** to evade a RE parry.
+
+### Meter — where the bar goes (2026-11-26) ❓
+Default: **SA as a combo ender** (damage + leaves me in SC). CE only for specific kills and big hits. Raw SC rarely. → Q104
+
+| Spend | 📊 data | Use it for |
+|---|---|---|
+| **SA** `236A+B+K` | i16 M, 39, 0 blk (⚑ sheet +4), +8 hit, break attack, enters SC; also `AS A+B+K`. No invincibility (not a reversal) | Replace any `TAS B` ender with `SA > 1K` 📚: `66B > WR B+K > TAS B > SA` 77 (vs BNB 68) · `3B` route 71 (vs 59) · `44B > TAS B > SA > 1K` 83 · `9A` / `A+G(2) > SA > 1K` 77 |
+| **CE** `A+B+K` | i16 M, 80, **−16** blk, KND, restores guard stamina | No fast punish (my `KK`/`AA` i12 are faster). Wins in spots: `4(A)` stun `> CE` 98 · `A+B` LH `> CE` 102 (SA route 97) · `66K > CE` kills vs Revenge/GUTS · round-ending damage |
+| **SC** `4A+B+K` | i6, invincible | Rarely raw — SA already gives SC with damage |
+
+**What SC gives me** 📊: `SC 4AB` break attack +2 (best closer, beats RE) · `SC BBB(B)` / `SC 4A+B(B)` +8 · `SC 44AB` +4, launches · `SC AS B+K` i14, 42 · `SC 2BB` / `SC B+KB` −8 (2nd hit steppable/GI-able) · `SC 236A+B` break attack, "best move in your kit" 📚 (3rd hit can be Resist Impacted).
 
 ---
 
@@ -374,6 +492,6 @@ Hidden ──────→ AS AA / TAS AA (2nd hit L) · 8B+KA (3rd hit L)
 - ❓ ⚑ `3A` (-14 📊) safe by pushback at range? (📚)
 - ❓ ⚑ `4K` → `66A+G`: guaranteed or frame trap?
 - ❓ ⚑ `AS K` LH vs throws?
-- ❓ `66A` → throw on hit vs 2B / Nightmare (📚 side throw works; not vs Ivy / Azwel).
+- ❓ `66A` hits (+6) → they hold guard → throw: side throw vs 2B / Nightmare (📚), none vs Ivy / Azwel. Mixup, not guaranteed (jab i12 beats throw i18).
 - ❓ ⚑ `6A+B` aGI vs `2A`: 📊 GI is "vs mids", 📚 says it catches most `2A` (SL). Also which follow-up after each catch type (📊 4 rows, F2).
 - Matchup extracts (Ivy, Nightmare, Azwel, 2B): [community-guides.md](community-guides.md#matchup-digest-matchups-tab-2021-01-04--my-characters--opponents-only) · full 📚 routes: [community-guides.md](community-guides.md).

@@ -431,6 +431,37 @@ Soul Charge *state*. The wiki tags all of them `SC`; that is unreliable.
 
 # PART 3 — DERIVED INDEXES
 
+## Branch points (2+ follow-ups)
+
+> **On paper** = every listed follow-up, including slide (lowercase) and hold `( )` variants: what the devs built off this node.
+> **Gameplay** = follow-ups you can still decide on *after* the parent starts (same-case input, no slide/hold). Slides and holds must be committed from the first press.
+> Sorted by on-paper count. Same stance prefix only. Lab-merged duplicates count once.
+
+| Node | On paper (Lvl i Blk/Hit) | n | Gameplay | n |
+|---|---|---|---|---|
+| `6B` | `6B2` M 18 -16/-6 · `6B4` M 18 -46/-36 · `6BA` ML 18 -10/-2 · `6BB` M 18 -6/KND | 4 | `6B2` · `6B4` · `6BA` · `6BB` | 4 |
+| `66AB` | `66AB(A)` HM 16 -28/-14 · `66AB(B)` HM 16 -33/-19 · `66ABA` HMM 16 -10/KND · `66ABB` HML 16 -12/4 | 4 | `66ABA` · `66ABB` | 2 |
+| `A` | `A(A)` HH 10 -6/4 · `AA` HH 10 -10/0 · `a(K)` MM 22 -6/2 · `aK` MM 22 -8/0 | 4 | `AA` | 1 |
+| `66B` | `66B(B)` MM 20 6/STN · `66B4` M 20 -44/-32 · `66BB` MM 20 -14/4 | 3 | `66B4` · `66BB` | 2 |
+| `BB` | `BB(B)` MMM 14 -6/4 · `BBB` MMMM 14 -6/4 · `BBK` L 20 -8/4 | 3 | `BBB` · `BBK` | 2 |
+| `FC 3A` | `FC 3A(A)` H 19 -20/-4 · `FC 3AA` LHH 24 -12/4 · `FC 3AB` H 29 -8/STN | 3 | `FC 3AA` · `FC 3AB` | 2 |
+| `B` | `BB` MM 14 -8/2 · `bK` MM 20 -12/-2 · `bA` M 32 -10/KND | 3 | `BB` | 1 |
+| `1kAA` | `1kAAB` MMML 28 -18/KND · `1kAAK` MMMM 28 -16/0 | 2 | `1kAAB` · `1kAAK` | 2 |
+| `3A` | `3A2` L 22 -15/1 · `3AK` LH 22 -2/KND | 2 | `3A2` · `3AK` | 2 |
+| `44K` | `44K2K` LL 38 -16/KND · `44KK` LMM 38 -6/6 | 2 | `44K2K` · `44KK` | 2 |
+| `4B` | `4BA` HM 12 -10/4 · `4BB` L 12 -12/2 | 2 | `4BA` · `4BB` | 2 |
+| `A+B` | `A+B2`   / · `A+B6` H 28 -4/KND | 2 | `A+B2` · `A+B6` | 2 |
+| `AA` | `AAA` HHM 10 -8/4 · `AAB` HHM 10 -14/4 | 2 | `AAA` · `AAB` | 2 |
+| `BHH A+B` | `BHH A+B2`   / · `BHH A+B6` H 28 -4/KND | 2 | `BHH A+B2` · `BHH A+B6` | 2 |
+| `FC 3KB` | `FC 3KB2` M 16 / · `FC 3KB6` MH 16 -4/KND | 2 | `FC 3KB2` · `FC 3KB6` | 2 |
+| `RE A` | `RE AA` HL  -4/KND · `RE AB` HM  -4/LNC | 2 | `RE AA` · `RE AB` | 2 |
+| `SC 66KAA` | `SC 66KAAB` MMMML 14 -18/KND · `SC 66KAAK` MMMMM 14 -16/0 | 2 | `SC 66KAAB` · `SC 66KAAK` | 2 |
+| `SC 6AK` | `SC 6AK2K` HLL 14 -16/KND · `SC 6AKK` HLMM 14 -6/6 | 2 | `SC 6AK2K` · `SC 6AKK` | 2 |
+| `SC AAB` | `SC AABB` HHMM 10 -12/4 · `SC AABK` HHL 10 10/STN | 2 | `SC AABB` · `SC AABK` | 2 |
+| `aK` | `aKB` MML 22 -14/KND · `aKK` MMM 22 -12/4 | 2 | `aKB` · `aKK` | 2 |
+| `6K` | `6K(A)` MH 16 -20/-4 · `6KA` MH 16 -12/4 | 2 | `6KA` | 1 |
+| `METER 236A+B+KA` | `METER 236A+B+Ka2` M 16 -10/6 · `METER 236A+B+KaG` M 16 -10/6 | 2 | — | 0 |
+
 ## Plus or neutral on BLOCK (neutral only)
 
 | Input | Name | Lvl | i | Dmg | Blk | Hit | CH | GD | Notes |

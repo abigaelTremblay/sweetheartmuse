@@ -18,7 +18,7 @@ so **−13 or better is safe vs her standing strikes only** 📊 — a benchmark
 | **B** ⚠️ | **Q37 — string `impact`: first hit or branch hit?** | `Xianghua/mixup-loops.md` §10 |
 | **C** | Run the 4-opener rotation | `Xianghua/mixup-loops.md` §10 |
 | **D** | Nightmare-specific safety checks | `Xianghua/mixup-loops.md` §9 · `04-matchups.md` |
-| **E** | Q31 damage scaling *(if time)* | `08-damage-model.md` |
+| ~~**E**~~ | ~~Q31 damage scaling~~ → closed 2026-11-26, see ✅ ANSWERED | `08-damage-model.md` §1e |
 
 ### Order and checkboxes
 
@@ -48,7 +48,7 @@ so **−13 or better is safe vs her standing strikes only** 📊 — a benchmark
 - [ ] ⚠️ Practice **not** mashing after her `agA`/`abA` (**+2 on block**)
 
 **E — if time**
-- [ ] **Q31** Damage scaling. Do `3B`→`22A+B` first: **46 / 47 / 48** tells the three models apart (`08-damage-model.md` §1b). Then `3B`→`3K` (34 vs 35)
+- ~~**Q31** Damage scaling~~ — closed 2026-11-26 (game code, `08-damage-model.md` §1e). Lab combo damage directly instead.
 
 # 🆕 2B — first lab (no lab time yet)
 
@@ -90,16 +90,19 @@ so **−13 or better is safe vs her standing strikes only** 📊 — a benchmark
 - [ ] **Q89** Armor reads: `6K` vs jabs; Devastating Vengeance `> 66B` (53) · `4A` break-attack payoff `> 236A+G` 96 vs `> 4KK` 80 → [gameplan](Nightmare/gameplan.md#2-armor-through-their-pressure-read-not-reaction)
 - [ ] **Q90** Stances: GS mixup off `66B6`; NSS `K` counter-hit bait · settle ⚑ `NSS K` −10/−14, `NSS (A)` −4/−20, `1A6` −12/0, `GS b6` −9/+8, `66a6`/`66K6` → [GS](Nightmare/gameplan.md#gs--grim-stride--adept) · [⚑ table](Nightmare/community-guides.md#vs-my-notes--framedata-2026-11-20)
 
-# 🆕 Sophitia — first lab (no lab time yet)
+# 🆕 Sophitia — first lab (started 2026-11-27)
 
 > 📖 [gameplan](Sophitia/gameplan.md) · 📚 [Encyclopedia digest](Sophitia/community-guides.md) · data + ⚑: [framedata](Sophitia/framedata.md). Everything ❓.
 
 - [ ] **Q91** AS/TAS inputs: `236` / `236236` / `2366`, cancel with `1_2_3G`, from crouch and from block → [stances](Sophitia/gameplan.md#stances--entries--method--when-the-data-doesnt-say)
-- [ ] **Q92** BnB: `3B` / `66B` / `66K` `> TAS B > 44B` (59/68/59); wall `66B w! 6B+K w! 6BA > 2BK > TAS B` (108) → [combos](Sophitia/gameplan.md#combos)
+- [ ] **Q92** BnB: `3B` / `66B` / `66K` `> TAS B > 44B` (59/68/59); wall `66B w! 6B+K w! 6BA > 2BK > TAS B` (108) → [combos](Sophitia/gameplan.md#combos). ✅ 2026-11-27: `66B > TAS B > 44B` 68 / `> 4B` 62; `3B`/`66K` versions still hard. Wall route ❓
 - [ ] **Q93** Punish ladder: `KK`/`AA` −12 · `AS B` −14 · `TAS B` −18 · `3B` −20; and `AS B:4_B` after a blocked low → [ladder](Sophitia/gameplan.md#3-punish-ladder-theyre-at--n)
 - [ ] **Q94** Close range: front / side (70) / `66A+G` throws; `6K` after plus frames (`TAS K`, `44kK` +4, `4K` hit +8) vs a recorded jab → [chart](Sophitia/gameplan.md#after-plus-frames--anti-mash-chart)
 - [ ] **Q95** Defense: `4A+B` / `4K` tech-crouch vs i12 jabs; `6A+B` auto-GI vs mids (and vs `2A` ⚑) → [defense](Sophitia/gameplan.md#4-defense-duck-step-impact)
-- [ ] **Q96** LH: `A+B` breaking GI/RE `> AS AA` (74); Heaven's Arch LH count (4+ vs 5 GIs ⚑); `3A` −14 punishable at max range? → [LH tree](Sophitia/gameplan.md#lh-follow-up-tree)
+- [ ] **Q103** Easier `66B` combo? Compare `66B > 22BAK` (✅ 2026-11-26: connects, **64**) vs `66B > WR B+K > 22BAK` (📚 78) vs BNB `66B > TAS B > 44B` (📚 68). Pick the one I land every time. ~~Scaling follow-ups~~ closed 2026-11-26 (§1e) → [combos](Sophitia/gameplan.md#combos) · [§1d](08-damage-model.md#1d-sophitia-66b--22bak--lab-2026-11-26-cumulative-counter-readings)
+- [ ] **Q104** Meter: land `SA > 1K` enders (`66B > WR B+K > TAS B > SA` 77, `44B > TAS B > SA > 1K` 83); check SA on block (0 vs +4 ⚑); then run SC pressure (`SC 4AB`, `SC BBB`, `SC 236A+B`). Compare with CE spots (`4(A) > CE` 98, `A+B` LH `> CE` 102) → [meter](Sophitia/gameplan.md#meter--where-the-bar-goes-2026-11-26-)
+- [ ] **Q96** LH: `A+B` breaking GI/RE `> AS AA` (74); ~~Heaven's Arch LH count (4+ vs 5 GIs ⚑)~~ ✅ 4 GIs (2026-11-27); `3A` −14 punishable at max range? → [LH tree](Sophitia/gameplan.md#lh-follow-up-tree)
+- [ ] **Q105** Sophitia lab leftovers (2026-11-27): `TAS B` timing after `2BK` LH (slowdown) · `A+G(2) > SA > 1K` (`3K` failed) · `6A+B` aGI `> 6BA > 2BK` (failed from neutral, untested after aGI) · `AS:B` double-JF routes (61 / 56) → [corrections](Sophitia/gameplan.md#corrections-log)
 
 # 🆕 Setsuka — first lab (no lab time yet)
 
@@ -177,8 +180,8 @@ who aren't blocking. Same for `FC 2A`, `BT 2A`, and `2B+K` (`SM`).
 | **37** | ⚠️⚠️ **Is a string's `impact` the FIRST hit or the BRANCH hit?** `BB`=i14 but `BBK`=i20 | **Invalidates my effective-startup math if it's the branch.** Every mixup timing claim rests on this |
 | **36** | **Does `BB` at +4 beat Nightmare's i16 jab?** | **The whole loop premise.** If this fails, the pressure game doesn't exist |
 | **34** | **Same for `66ABB`** after a blocked `66AB` (-8) | `66AB` is the #1 new addition. 📚 `66ABA` "safe vs most, can GC"; `66AB` "recovers FC" |
-| **31** | ⭐⭐ **NEW: separate the two damage-scaling models** — do a **2-hit** combo and read the counter | **Ends lab guesswork permanently.** `3B`→`3K` = **34** or **35** · `3B`→`66K` = **37** or **38** · `3B`→`22A+B` = **46** or **48**. Also confirm raw `3B` = **24**. See `08-damage-model.md` |
-| **32** | **NEW: what is the hit-4 multiplier?** | Needed for anything longer than 3 hits (the `6B2` and RE routes are 4–5 hits) |
+| ~~**31**~~ | ~~Separate the two damage-scaling models~~ | → ✅ ANSWERED (2026-11-26, §1e) |
+| ~~**32**~~ | ~~What is the hit-4 multiplier?~~ | → ✅ ANSWERED (2026-11-26, §1e) |
 | **25** | ⭐ **NEW: why does `BB(B)` beat buttons that `A(A)` only trades with?** | Both list +4. `BB(B)` behaves ~1f better. *(No longer "the only RE-punish entry" — `A(A)` works vs early release, Q57)* |
 | **26** | ⭐ **NEW: `PXS A+B` timed on the guard→swing transition** | Confirmed working off `A(A)` → `2 ~ PXS`. **Drill the timing** — this is a reaction window, not a prediction |
 | **11** | `3A2`/`6B2` low-profile vs **i14 MIDS** | Expected to lose. Confirm the boundary (Groh/Geralt/Zasalamel). 📚 PXS evades highs + **horizontal** mids + **thrust** vertical mids → non-thrust verticals should hit |
@@ -220,7 +223,7 @@ who aren't blocking. Same for `FC 2A`, `BT 2A`, and `2B+K` (`SM`).
 | **7** | Does `66(A)` pushback make it safe? (-12 blk / **-4 on hit**) |
 | **63** | CS entries 📚: `22(A)` LH from their back > `CS` (85) · `RE 2` win > `CS` (90). Easier than raw? |
 | **64** | ✅ 2026-11-20: `66[A]` LH > `9B+K > 4A > 4B8 > 2A+BB` (90) is now my far route; `AA` LH > `6B[A] > SE [K] > SE B×3` (78) / `> SE CE` (101) near. Left: execute them under pressure |
-| **68** | Damage decomposition tests — [§1c list](08-damage-model.md#1c-ivy-lh-routes--lab-2026-10-17-cumulative-counter-readings) (`66(A)` non-LH split · non-LH `6B` follow-up · T1: reset vs no-reset spread · T2: `6B[A]` in one run) |
+| ~~**68**~~ | ~~Damage decomposition tests~~ | → ✅ ANSWERED (2026-11-26, §1e) |
 | **65** | ⚠️ Still no solid punish game (2026-11-20). ✅ `FC 1B > BT A > 2A+BB` ~70 (crouched high) · ✅ `3B > 6B8` 48. Left: `66BB` · `A+G` as punishes — [Payoff tree](Ivy/gameplan.md#payoff-tree) |
 | **66** | Throw breaks vs Hilde: dummy random throw — **react** instead of guarding. Which button breaks which throw? |
 | **69** | SE: from `6B(A)` (+4) → `SE K` / `SE 4A` / `SE A+G` vs a recorded jab and a random-guard dummy. Do they duck `6B(A)`'s H 2nd hit? Does `SE (K)` stay in SE? [SE tree](Ivy/gameplan.md#advantage--se-mixup-choose-before-pressing) |
@@ -251,6 +254,7 @@ who aren't blocking. Same for `FC 2A`, `BT 2A`, and `2B+K` (`SM`).
 
 | # | Question | Answer |
 |---|---|---|
+| **31 · 32 · 68 · Q103 scaling** | How does combo scaling work? | ✅ **2026-11-26: from the game code** ([§1e](08-damage-model.md#1e-game-code-leads-2026-11-26---sc6moddingdocs)). Step multipliers ×1.0 / 0.8 / 0.7 / 0.6, then ×0.5 cap; × the starter's own factor; × counter hit (1.2), LH and Guts; fractional damage, so readouts vary ±1. **Too many inputs to predict by hand → lab combo damage directly.** No more scaling experiments |
 | **72** | `1K`/`2K` vs Soul Wave windup? | ✅ **2026-11-20: ample time.** `1K` short range (CH KND → `1K`), `2K` a bit longer. [§0](Nightmare/counter-matchup.md#0-lab-results--2026-11-20) |
 | **74** | Grabs vs armor? | ✅ **2026-11-20: grabs work; `2A+G`/`3A+G` (lows) pass.** Mind `2A+G` spacing (whiffs too close) |
 | **76** | 22-dmg threshold? | ✅ **2026-11-20: `3B` (22) and `33_99K` pass.** `B+K` also good: steps out of Soul Wave range, CH = LH |

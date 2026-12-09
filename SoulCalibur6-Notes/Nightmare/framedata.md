@@ -434,20 +434,19 @@ No prefix = **usable from neutral standing**. Anything else is gated.
 
 ## Branch points (2+ follow-ups)
 
-> Children are options chosen **before** the next input, not a guaranteed sequence.
+> **On paper** = every listed follow-up, including slide (lowercase) and hold `( )` variants: what the devs built off this node.
+> **Gameplay** = follow-ups you can still decide on *after* the parent starts (same-case input, no slide/hold). Slides and holds must be committed from the first press.
+> Sorted by on-paper count. Same stance prefix only. Lab-merged duplicates count once.
 
-| Node | Children (Lvl i Blk/Hit) | n |
-|---|---|---|
-| `3A` | `3AA` MM -20/KND · `3AB` MM -6/STN · `3AK` MH 2/KND | 3 |
-| `1(A)` | `1(A)6` L 14/LNC · `1(A)K` H 2/KND | 2 |
-| `22A` | `22AA` MM -16/KND · `22Aa6` M -14/-4 | 2 |
-| `44B` | `44B(B)` MM 6/LNC · `44BB` MM 2/LNC | 2 |
-| `4B` | `4BB` MM -12/2 · `4BBB` MMM -14/KND | 2 |
-| `4K` | `4KB` MM -12/0 · `4KK` MH -6/KND | 2 |
-| `6A` | `6AA` HH 2/KND · `6AaG` H -11/1 | 2 |
-| `A` | `AA` HM -10/KND · `Aa6` H -32/-22 | 2 |
-| `B` | `BB` MM -16/KND · `Bb4` M -6/KND | 2 |
-| `WR A` | `AA` ML -24/KND · `Aa6` M -12/0 | 2 |
+| Node | On paper (Lvl i Blk/Hit) | n | Gameplay | n |
+|---|---|---|---|---|
+| `3A` | `3AA` MM 20 -20/KND · `3AB` MM 20 -6/STN · `3AK` MH 20 2/KND | 3 | `3AA` · `3AB` · `3AK` | 3 |
+| `A` | `AA` HM 16 -10/KND · `aB` M 20 -12/STN · `agA` H 16 2/KND | 3 | `AA` | 1 |
+| `1(A)` | `1(A)K` H 70 2/KND · `1(A)6` L 62 14/LNC | 2 | `1(A)K` · `1(A)6` | 2 |
+| `4K` | `4KB` MM 18 -12/0 · `4KK` MH 18 -6/KND | 2 | `4KB` · `4KK` | 2 |
+| `1A` | `1aK` H 40 2/KND · `1A6` L 32 -12/14 | 2 | `1A6` | 1 |
+| `44B` | `44BB` MM 34 2/LNC · `44B(B)` MM 34 6/LNC | 2 | `44BB` | 1 |
+| `NSS A` | `NSS aB` M 27 -18/KND · `NSS a(B)` M 27 -2/KND | 2 | — | 0 |
 
 ## Plus or neutral on BLOCK
 

@@ -230,6 +230,23 @@ Xianghua, Kilik, and Taki are the only characters with **while-downed attacks**.
 - Best used **at midrange as an approach**, and to **whiff-punish**.
 - In RE: `8`/`2` dodges `B`, `6` dodges `A`, `4` dodges `K`.
 
+### Step recovery 📊 (SuperCombo System + Dustloop System Data, 2026-11-26)
+
+| Movement | Locked for | Earliest guard / attack |
+|---|---|---|
+| Sidestep `2`/`8` | 12f | frame 13 |
+| Sidestep, then `6`+`G` | 10f | frame 11 (cancels into a forward step) |
+| Backstep `4` | 15f | frame 16 |
+| BT sidestep | 12f | frame 13 (faces forward on frame 5–6) |
+| Forward step | — | guard at any time |
+| iFC, for comparison | ~6f | — |
+
+- **Step → attack = 12 + the move's startup.** A step into an i12 jab hits around frame 24.
+- **Treat a successful step like blocking at about −12.** Pick the punish with that in mind.
+- **Can't guard until frame 13:** a delayed follow-up from them can still catch the step.
+- **Counter-hit risk:** a horizontal that hits during the 12f is a CH; during a backstep, **any** hit is a CH.
+- ❓ Untested in the lab.
+
 ---
 
 ## Soul Gauge 📊
@@ -285,6 +302,55 @@ Highest armor presence: **Nightmare, Astaroth.**
 Attacking while at minus frames. Legitimate in SC6 because GI/evasion make it risky
 for the advantaged player to press. Tech-crouch/tech-jump moves are especially good
 for interrupting mixups.
+
+## Universal core moveset 📊 (2026-11-26)
+
+Cross-check of the 7 framedata sheets (2B, Azwel, Ivy, Nightmare, Setsuka, Sophitia, Xianghua) for inputs that every character has.
+**36 inputs exist for all 7; 45 for all 6 non-Azwel characters.** Fewer than 20 of them have the *same job* for everyone.
+Values are typical ranges from the wiki.
+
+**Azwel = exception (gimmick).** He shows 9 gaps, mostly kicks and `A+B`. They're mostly notation: the wiki groups his inputs (`[3/6/9]K`, `[2/8]K`) and his weapon-summon strings replace the normal slots. Leave him out of the core.
+Other real gaps:
+- Setsuka: no `44A/B/K` and no `66B`; her Iai stance does that job.
+- 2B: no `BT B/2B/K` and no `RE A`.
+- Xianghua's sheet keys system moves (`FC A`, CE) differently; that's a notation gap, not missing moves.
+
+### Same job everywhere — the portable kit
+
+| Input | Job | Typical |
+|---|---|---|
+| `A`, `AA` | High jab: interrupt, fastest punish | i10–12, about −8 (Nightmare i16) |
+| `2A` / `FC A` | Special-low jab that ducks highs | i12, about −6 |
+| `B`, `BB`, `BBB` | Fast mid poke / string | i14–16, −6 to −10 |
+| `2B` | Mid poke | i14–16, about −8 |
+| `K` | High kick | i12, about −8 |
+| `3K` | Fast mid kick | i13–14, −6 to −8 |
+| `2K` | Low kick | **i16, −14 in 6 of 7** (2B −12) |
+| `1K` | "Safer" low kick, about 0 on hit | i16–24, −14 |
+| `1A`, `1B` | Long-range low, unsafe | i18–32, −12 to −22 |
+| `9K` | Mid, often knocks down on hit | i18–26, −6 to −12 |
+| `A+B` | Break attack | i32–42, **plus on block** |
+| `WR K` | Fastest rising mid | i12–14 |
+| `WR B` | Rising mid | i14–20 |
+| `BT A`, `BT B`, `BT 2B` | Back-turned high jab / mids | i12–18 |
+| `A+G`, `4A+G` | Throws | i18 high |
+| `B+G` | Reversal Edge | i46 (Setsuka i35) |
+| `4A+B+K`, `A+B+K`, `236A+B+K` | SC, CE, SA | — |
+| GI | Not in the sheets, same for everyone | — |
+
+### Same input, different job — learn per character
+
+These are the character-specific moves: launchers, plus frames on block, unblockables and stance entries.
+- Directional A/B: `3A`, `3B`, `4A`/`6A`/`9A`, `4B`/`6B`/`9B`, `6A+B`, `4A+B`, `2A+B`, `6BB`.
+- Movement attacks: `66A`/`66B`/`66K`, `22A`/`22B`/`22K`, `44A`/`44B`/`44K` (often knock down or launch on hit; startup ranges from i18 to i38), `FC 3B` (launcher for some).
+- Command moves: `B+K`, `4B+K` (often unblockable, i60+), `6B+K`.
+- RE follow-ups: `RE A` / `RE K`.
+
+### Takeaways
+
+- **Defence and neutral transfer; offence doesn't.** With the kit above you can interrupt, duck highs, poke with safe mids, low, throw, GI, RE and CE on any character. Damage and pressure tools don't carry over.
+- **Picking up a character = the kit plus 5 moves:** an i12 punish, an i14–16 punish, a launcher, a safe mid and a good low.
+- **Why Sophitia teaches well:** her game leans on exactly the portable kit (safe mids, `2A` tech crouch, GI, throws). Defensive habits built on her carry over to every character.
 
 ## Input notation — physical execution
 

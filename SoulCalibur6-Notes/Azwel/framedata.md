@@ -426,23 +426,30 @@ Identical to Xianghua/2B — see `../07-glossary.md`. Azwel-specific:
 
 > Derived mechanically from the raw fields. **Inherits every ⚑ flag.** Not lab-verified.
 
-## ⭐ Branch points with 3+ follow-ups (likely designed identity tools)
+## Branch points (2+ follow-ups)
 
-> Children are **options chosen before the next input**, not a guaranteed sequence. Interruptibility after block is ❓.
+> **On paper** = every listed follow-up, including slide (lowercase) and hold `( )` variants: what the devs built off this node.
+> **Gameplay** = follow-ups you can still decide on *after* the parent starts (same-case input, no slide/hold). Slides and holds must be committed from the first press.
+> Sorted by on-paper count. Same stance prefix only. Lab-merged duplicates count once.
 
-| Node | Attack branches (Blk/Hit) | Stance exits K / 6K / 4K | Total |
-|---|---|---|---|
-| ⭐ `BB` | `BBA` -10/2 · `BBB` -6/STN | `BB4K` –/– · `BB6K` –/– · `BBK` -12/– | 5 |
-| ⭐ `BoB AA` | `AAA` -8/10 · `AAB` –/KND | `AA4K` –/– · `AA6K` –/– · `AAK` -2/8 | 5 |
-| `22A` |  | `22A4K` 0/STN · `22A6K` 0/STN · `22AK` 0/STN | 3 |
-| `22B` |  | `22B4K` 12/STN · `22B6K` 12/STN · `22BK` 12/STN | 3 |
-| `2A` |  | `2A4K` –/– · `2A6K` –/– · `2AK` -2/10 | 3 |
-| `2BB` |  | `2BB4K` –/– · `2BB6K` –/– · `2BBK` -6/– | 3 |
-| `FC A` |  | `A4K` –/– · `A6K` –/– · `AK` -2/10 | 3 |
-| `FC A+B` |  | `A+B4K` –/– · `A+B6K` –/– · `A+BK` –/– | 3 |
-| `RE A` |  | `A4K` –/STN · `A6K` –/STN · `AK` –/STN | 3 |
-
-> ⭐ = 3+ attack branches, or 2+ attack branches **plus** stance exits.
+| Node | On paper (Lvl i Blk/Hit) | n | Gameplay | n |
+|---|---|---|---|---|
+| `BB` | `BBB` M 14 -6/STN · `BBK` MM 14 -12/ · `BB6K` MM 14 / · `BB4K` MM 14 / · `BBA` MMH 14 -10/2 | 5 | `BBB` · `BBK` · `BB6K` · `BB4K` · `BBA` | 5 |
+| `BoB AA` | `BoB AAA` HHH 12 -8/10 · `BoB AAB` HHM 12 /KND · `BoB AAK` HH 12 -2/8 · `BoB AA6K` HH 12 / · `BoB AA4K` HH 12 / | 5 | `BoB AAA` · `BoB AAB` · `BoB AAK` · `BoB AA6K` · `BoB AA4K` | 5 |
+| `B` | `BA` MH 14 0/KND · `BB` MM 14 -8/0 · `b6` H 22 -2/6 · `b4` M 16 -8/2 | 4 | `BA` · `BB` | 2 |
+| `22A` | `22AK` H  0/STN · `22A6K` H  0/STN · `22A4K` H  0/STN | 3 | `22AK` · `22A6K` · `22A4K` | 3 |
+| `22B` | `22BK` M 20 12/STN · `22B6K` M 20 12/STN · `22B4K` M 20 12/STN | 3 | `22BK` · `22B6K` · `22B4K` | 3 |
+| `2A` | `2AK` SLSL 14 -2/10 · `2A6K` SLSL 14 / · `2A4K` SLSL  / | 3 | `2AK` · `2A6K` · `2A4K` | 3 |
+| `2BB` | `2BBK` MM 16 -6/ · `2BB6K` MM 16 / · `2BB4K` MM 16 / | 3 | `2BBK` · `2BB6K` · `2BB4K` | 3 |
+| `FC A` | `FC AK` SLSL 14 -2/10 · `FC A6K` SLSL 14 / · `FC A4K` SLSL  / | 3 | `FC AK` · `FC A6K` · `FC A4K` | 3 |
+| `FC A+B` | `FC A+BK` M 12 / · `FC A+B6K` M 12 / · `FC A+B4K` M 12 / | 3 | `FC A+BK` · `FC A+B6K` · `FC A+B4K` | 3 |
+| `RE A` | `RE AK`   /STN · `RE A6K`   /STN · `RE A4K`   /STN | 3 | `RE AK` · `RE A6K` · `RE A4K` | 3 |
+| `6B` | `6BA` MHHH 14 -4/-8 · `6BB` MM 14 0/KND | 2 | `6BA` · `6BB` | 2 |
+| `A` | `AA` HH 10 -6/0 · `AB` HM 10 -20/LNC | 2 | `AA` · `AB` | 2 |
+| `AA` | `AAA` HHMMMMM 10 -8/4 · `AAB` HHM 10 -4/6 | 2 | `AAA` · `AAB` | 2 |
+| `BoB A` | `BoB AA` HH 12 -6/0 · `BoB AB` HMM 12 -18/8 | 2 | `BoB AA` · `BoB AB` | 2 |
+| `CoE A` | `CoE AA` HH 24 2/KND · `CoE AB` HM 24 -4/KND | 2 | `CoE AA` · `CoE AB` | 2 |
+| `3B` | `3BB` MM 20 -10/KND · `3B(B)` MM 20 -4/ | 2 | `3BB` | 1 |
 
 ## K / 6K / 4K suffix families — same string, three stance exits
 

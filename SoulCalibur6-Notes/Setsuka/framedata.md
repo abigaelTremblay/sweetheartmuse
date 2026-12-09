@@ -402,14 +402,17 @@ No prefix = **usable from neutral standing**. Anything else is gated.
 
 ## Branch points (2+ follow-ups)
 
-> Children are options chosen **before** the next input, not a guaranteed sequence. Same prefix only.
+> **On paper** = every listed follow-up, including slide (lowercase) and hold `( )` variants: what the devs built off this node.
+> **Gameplay** = follow-ups you can still decide on *after* the parent starts (same-case input, no slide/hold). Slides and holds must be committed from the first press.
+> Sorted by on-paper count. Same stance prefix only. Lab-merged duplicates count once.
 
-| Node | Children (Lvl i Blk/Hit) | n |
-|---|---|---|
-| `8B+K` | `8B+KA` H 20 -12/8 · `8B+KB` M 26 -12/KND/LNC · `8B+KK`   / | 3 |
-| `236` | `2362aB` M 16 -16/KND · `236A+G`  18 / | 2 |
-| `B+KB` | `B+KBB+K` MMM 24 -14/KND · `B+KBA+B` MMM 24 -14/KND | 2 |
-| `[4]K` | `[4]KB` HM 24 0/10 · `[4]Kb6` HM 24 -12/LNC | 2 |
+| Node | On paper (Lvl i Blk/Hit) | n | Gameplay | n |
+|---|---|---|---|---|
+| `B` | `BB` MM 14 -6/2 · `bA` M 20 -22/KND · `b(A)` M 20 -25/8 · `b4` H 17 -8/4 · `b6` M 16 -6/2 · `bK` MH 22 -6/4 | 6 | `BB` | 1 |
+| `8B+K` | `8B+KA` H 20 -12/8 · `8B+KB` M 26 -12/KND/LNC · `8B+KK`   / | 3 | `8B+KA` · `8B+KB` · `8B+KK` | 3 |
+| `A` | `AA` HH 12 -6/2 · `aB` M 18 -4/12 · `agB` M 22 -22/LNC | 3 | `AA` | 1 |
+| `B+KB` | `B+KBB+K` MMM 24 -14/KND · `B+KBA+B` MMM 24 -14/KND | 2 | `B+KBB+K` · `B+KBA+B` | 2 |
+| `236` | `2362aB` M 16 -16/KND · `236A+G`  18 / | 2 | `236A+G` | 1 |
 
 ## Plus or neutral on BLOCK  (12)
 

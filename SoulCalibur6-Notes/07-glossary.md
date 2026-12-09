@@ -98,6 +98,9 @@ Mitsurugi `SS` = Silent Step · Ivy `SS` = Summon Suffering.
 | Mashing | Attacking at negative frames. Risky (counter hit) but denies the opponent free pressure |
 | Small Calibur | Poke-heavy, minimal-risk playstyle |
 | Unga | Reckless aggression |
+| **OS** (Option Select) | One action that covers **several** opponent choices at once, so you don't have to guess. E.g. a TC mid horizontal (Sophitia `AS AA`) beats highs, steps *and* crouchers in one press; "Kilik's 3K option-selects TAS AA/AB" = one answer beats every `TAS A~` variation. |
+| **GI'd** / GIed | Guard Impacted. "The 2nd K can be GIed" = the gap after the 1st hit is big enough to GI the 2nd. |
+| **Jail** | A string **jails** when the next hit arrives before block-stun from the previous one ends → defender is locked into blocking (no duck, step, GI or attack). Jailing = safe to finish; non-jailing = a gap the opponent can exploit, **but** it also catches people who duck/act early (Sophitia `KK` vs `AA`/`BB`). |
 
 > ⭐ **"Teching" and "ukemi" are the same thing** — you asked about this. Rolling is
 > just ukemi in a direction.

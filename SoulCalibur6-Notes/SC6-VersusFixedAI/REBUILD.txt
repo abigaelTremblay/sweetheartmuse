@@ -1,0 +1,44 @@
+SC6 Versus Fixed AI - how to rebuild after a game update
+=========================================================
+
+WHEN: Versus mode misbehaves after an SC6 update, or you want different values.
+First aid: delete ~mods\VersusFixedAI_P.pak (restores vanilla), then rebuild.
+
+QUICK REBUILD (5 minutes)
+1. Install Python 3, then:   pip install pycryptodome
+2. Close the game.
+3. Run from this folder:     python rebuild.py
+   (Optional args: python rebuild.py "<SoulcaliburVI Steam folder>" "<output.pak>")
+4. Copy the new VersusFixedAI_P.pak into
+   <Steam>\steamapps\common\SoulcaliburVI\SoulcaliburVI\Content\Paks\~mods\
+5. Verify: TEST_HardIsLegendary_P.pak trick - temporarily edit RANK/WAZA in
+   rebuild.py so Hard = (6,6)/(5,5), rebuild, check Versus Hard feels Legendary, revert.
+
+CHANGE THE VALUES: edit the RANK and WAZA dicts at the top of rebuild.py.
+   Key = vanilla (min,max), value = new (min,max).
+   Rank order: Normal, Hard, VeryHard, Legendary. Waza order: Hard, VeryHard, Legendary.
+   Easy (and Normal's waza) are not random ranges; not covered.
+   Waza 6-7 breaks some characters - keep waza <= 5. Rank 6 = Arcade Legendary.
+
+IF rebuild.py FAILS - what it does, so an AI agent or you can redo it by hand:
+- SC6 is Unreal Engine 4.17, pak version 4, index + data AES-256-ECB encrypted.
+  Key (2026): 0x51794E5444284273614E6C675F297132754F3936626C667A25744E4379232E67
+  If it changed, the script scans SoulcaliburVI.exe for 32-byte windows that
+  decrypt the pak index to "../../../". Tools like FModel/repak also accept the key.
+- Target asset: /Game/UI/GameFlow/GameScenes/BattleSetup/VersusBattleSetupScene
+  (.uasset + .uexp, a Blueprint). It calls RandomIntegerInRange to set
+  CpuRankLevel / CpuWazaLevel per difficulty (ChangeBattleCpuRankLevel/WazaLevel).
+- In the .uexp bytecode each call's literals look like:
+  1D <int32 min> 1D <int32 max> 16   (EX_IntConst, EX_IntConst, EX_EndFunctionParms)
+  2026 vanilla pairs in file order: rank 1-2, 2-3, 3-4, 4-5; waza 1-3, 2-4, 3-5.
+  Overwrite the int32s (same size, so nothing else needs fixing).
+- Repack both files (uncompressed, unencrypted) into a pak v4 with mount point
+  ../../../SoulcaliburVI/Content/ ; name must end in _P.pak ; place in Paks\~mods\.
+  UnrealPak 4.17 or repak can do this too. No .sig file needed.
+- If the update moved the randomization out of this Blueprint (no matching
+  pairs), search other BattleSetup assets for "CpuRank"/"Waza" names.
+
+Background: Versus rolls the CPU's rank (strength) and waza (move variety) each
+match; Legendary rolls rank 4-5, waza 3-5. Arcade Legendary uses rank 6, waza 7.
+Source: FluffyQuack's Reddit post "How AI difficulty works in SC6" (r/SoulCalibur, 2019).
+Built 2026-11-28; verified in game (Hard test = Legendary-like).

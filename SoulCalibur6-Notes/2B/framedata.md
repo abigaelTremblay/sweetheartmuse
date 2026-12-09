@@ -437,28 +437,36 @@ Identical to Xianghua — see `../Xianghua/framedata.md` and `../07-glossary.md`
 
 > Derived mechanically from the raw fields above. **Inherits every ⚑ flag.** Not lab-verified.
 
-## ⭐ Branch points with 3+ follow-ups (likely designed identity tools)
+## Branch points (2+ follow-ups)
 
-> A node with many children = the designers built a decision there. **Children are options, not a guaranteed sequence** — whether each branch is interruptible after the node is blocked is ❓.
+> **On paper** = every listed follow-up, including slide (lowercase) and hold `( )` variants: what the devs built off this node.
+> **Gameplay** = follow-ups you can still decide on *after* the parent starts (same-case input, no slide/hold). Slides and holds must be committed from the first press.
+> Sorted by on-paper count. Same stance prefix only. Lab-merged duplicates count once.
 
-| Node | Attack branches | Stance exits (6/4/8) | Total |
-|---|---|---|---|
-| ⭐ `6K` | `6K(K)` 2/KND · `6KB` -18/KND · `6KK` -6/8 | `6K4` -26/-14 · `6K6` -6/6 · `6K8` -22/-10 | 6 |
-| ⭐ `AAA` | `AAAA` -8/KND · `AAAB` -14/KND | `AAA4` -14/-8 · `AAA6` 6/12 · `AAA8` -10/-4 | 5 |
-| `6BB` | `6BBB` -8/6 | `6BB4` -20/-4 · `6BB6` -2/16G · `6BB8` -18/0 | 4 |
-| `AGS A` | `AA` -8/-4 | `A4` -14/-6 · `A6` -4/6 · `A8` -14/-4 | 4 |
-| `AGS K` | `KK` -8/LNC | `K4` -16/-10 · `K6` 0/6 · `K8` -12/-6 | 4 |
-| `1B` |  | `1B4` -26/-18 · `1B6` -6/2 · `1B8` -22/-14 | 3 |
-| `22B` |  | `22B4` -28/-7 · `22B6` -8/15 · `22B8` -24/-2 | 3 |
-| `44(B)` |  | `44(B)4` -8/STN · `44(B)6` 6/STN · `44(B)8` -4/STN | 3 |
-| `44B` |  | `44B4` -18/KND · `44B6` -8/KND · `44B8` -18/KND | 3 |
-| `66A` |  | `66A4` -21/-15 · `66A6` -6/0 · `66A8` -8/0 | 3 |
-| `66B` |  | `66B4` -18/-4 · `66B6` 2/12 · `66B8` -16/-4 | 3 |
-| ⭐ `6B` | `6B(K)` -4/KND · `6BB` -24/-6 · `6BK` -8/2 |  | 3 |
-| ⭐ `AL AA` | `AAA` –/– · `AAB` -16/KND · `AAK` -28/KND |  | 3 |
-| `SC AGS A` |  | `A4` -7/KND · `A6` 6/KND · `A8` -4/KND | 3 |
-
-> ⭐ = 3+ real attack branches, or 2+ attack branches **plus** a stance exit. Pure 6/4/8 nodes are a single "go to stance" decision with three flavours.
+| Node | On paper (Lvl i Blk/Hit) | n | Gameplay | n |
+|---|---|---|---|---|
+| `6K` | `6K6` MMM 16 -6/6 · `6K4` MMM 16 -26/-14 · `6K8` MMM 16 -22/-10 · `6KB` MMMM 16 -18/KND · `6KK` MMMHH 16 -6/8 · `6K(K)` MMMH 16 2/KND | 6 | `6K6` · `6K4` · `6K8` · `6KB` · `6KK` | 5 |
+| `AAA` | `AAA6` HHHHH 12 6/12 · `AAA4` HHHHH 12 -14/-8 · `AAA8` HHHHH 12 -10/-4 · `AAAA` HHHHHH 12 -8/KND · `AAAB` HHHHHMMM 12 -14/KND | 5 | `AAA6` · `AAA4` · `AAA8` · `AAAA` · `AAAB` | 5 |
+| `66A` | `66A6` LH 20 -6/0 · `66A4` LH 20 -21/-15 · `66A8` LH 20 -8/0 · `66aK` LHL 20 -14/-4 · `66a(K)` LHM 20 -14/-6 | 5 | `66A6` · `66A4` · `66A8` | 3 |
+| `6BB` | `6BB6` MMMMM 18 -2/16G · `6BB4` MMMMM 18 -20/-4 · `6BB8` MMMMM 18 -18/0 · `6BBB` MMMMMMM 18 -8/6 | 4 | `6BB6` · `6BB4` · `6BB8` · `6BBB` | 4 |
+| `AGS A` | `AGS A6` MM 14 -4/6 · `AGS A4` MM 14 -14/-6 · `AGS A8` MM 14 -14/-4 · `AGS AA` MMMMMM 14 -8/-4 | 4 | `AGS A6` · `AGS A4` · `AGS A8` · `AGS AA` | 4 |
+| `AGS K` | `AGS K6` MMMM 16 0/6 · `AGS K4` MMMM 16 -16/-10 · `AGS K8` MMMM 16 -12/-6 · `AGS KK` MMMMH 16 -8/LNC | 4 | `AGS K6` · `AGS K4` · `AGS K8` · `AGS KK` | 4 |
+| `1B` | `1B6` L 18 -6/2 · `1B4` L 18 -26/-18 · `1B8` L 18 -22/-14 | 3 | `1B6` · `1B4` · `1B8` | 3 |
+| `22B` | `22B6` M 18 -8/15 · `22B4` M 18 -28/-7 · `22B8` M 18 -24/-2 | 3 | `22B6` · `22B4` · `22B8` | 3 |
+| `44(B)` | `44(B)6` M 40 6/STN · `44(B)4` M 40 -8/STN · `44(B)8` M 40 -4/STN | 3 | `44(B)6` · `44(B)4` · `44(B)8` | 3 |
+| `44B` | `44B6` M 32 -8/KND · `44B4` M 32 -18/KND · `44B8` M 32 -18/KND | 3 | `44B6` · `44B4` · `44B8` | 3 |
+| `66B` | `66B6` M 16 2/12 · `66B4` M 16 -18/-4 · `66B8` M 16 -16/-4 | 3 | `66B6` · `66B4` · `66B8` | 3 |
+| `AL AA` | `AL AAA` HHHHH 12 / · `AL AAB` HHMM 12 -16/KND · `AL AAK` HHM 12 -28/KND | 3 | `AL AAA` · `AL AAB` · `AL AAK` | 3 |
+| `SC AGS A` | `SC AGS A6` MMM 14 6/KND · `SC AGS A4` MMM 14 -7/KND · `SC AGS A8` MMM 14 -4/KND | 3 | `SC AGS A6` · `SC AGS A4` · `SC AGS A8` | 3 |
+| `6B` | `6BB` MMMMM 18 -24/-6 · `6BK` MMM 18 -8/2 · `6B(K)` MMMM 18 -4/KND | 3 | `6BB` · `6BK` | 2 |
+| `B` | `BA` MLLL 14 -12/2 · `BB` MM 14 -8/-2 · `b6` H 14 0/6 | 3 | `BA` · `BB` | 2 |
+| `22A` | `22AA` HHH 20 -2/10 · `22AB` HHM 20 -10/2 | 2 | `22AA` · `22AB` | 2 |
+| `4BB` | `4BBB` MMM 24 -28/KND · `4BB6B` MMM 24 -10/KND | 2 | `4BBB` · `4BB6B` | 2 |
+| `AA` | `AAA` HHHHH 12 -4/2 · `AAB` HHMMM 12 -14/KND | 2 | `AAA` · `AAB` | 2 |
+| `AGS B` | `AGS BA` LLL 28 -24/KND · `AGS BB` LSM 28 -6/KND | 2 | `AGS BA` · `AGS BB` | 2 |
+| `WR B` | `WR BB` MM 16 -12/KND · `WR BK` MM 16 -14/LNC | 2 | `WR BB` · `WR BK` | 2 |
+| `22K` | `22KK` LHHHM 22 -14/KND · `22K(K)` LHHHM 22 6/KND | 2 | `22KK` | 1 |
+| `A` | `AA` HH 12 -10/0 · `aB` H 28 -4/KND | 2 | `AA` | 1 |
 
 ## 6 / 4 / 8 suffix families — same string, three stance exits
 

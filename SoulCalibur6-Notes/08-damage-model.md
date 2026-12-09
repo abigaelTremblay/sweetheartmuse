@@ -140,6 +140,95 @@ Raw readings as reported. Listed = 📊 `Ivy/framedata.md`. "Added" = difference
 3. The same `6B` follow-up off a **non-LH** launch (e.g. `3B > 6B` if it connects): compare with the +15 here. Separates "LH boosts what follows" from "airborne bonus".
 4. T1 reset vs no-reset runs (above).
 5. T2 `6B[A]` checks (above).
+
+---
+
+## 1d. Sophitia `66B > 22BAK` — ✅ lab 2026-11-26 (cumulative counter readings)
+
+Raw readings as reported, building the string up one hit at a time. Listed = 📊 `Sophitia/framedata.md` (`66B` 26 · `22B` 20 · `22BAK` 20,7,20).
+
+| Step | ✅ Alone | Added | ✅ After `66B` (26) | Added | Added after `66B` ÷ added alone | ÷ listed |
+|---|---|---|---|---|---|---|
+| `22B` | 22 | 22 | 41 | 15 | **0.68** | 75% |
+| `22BA` | 28 | 6 | 47 | 6 | **~1.0** | 86% |
+| `22BAK` | **50** | 22 | **64** | 17 | **0.77** | 85% |
+| whole `22BAK` | 50 | — | — | 38 | **0.76** | 81% |
+
+✅ **Q103 partly answered:** `66B > 22BAK` connects fully for **64** (vs 📚 `66B > WR B+K > 22BAK` 78, BNB `66B > TAS B > 44B` 68).
+
+### What this settles
+- ❌ **Hypothesis "one scaling step per move" (e.g. one −15% for the whole `22BAK`) doesn't fit.** The three hits of one move scale by **0.68 / ~1.0 / 0.77**. One shared factor would give the same ratio for all three.
+- ❌ **Scaling isn't monotonic here.** The later hit (`K`, 0.77) is scaled *less* than the earlier one (`B`, 0.68), and `A` is barely scaled at all.
+- ❌ **Rounding can't rescue it.** Allowing ±1 on every rounded total, `A` adds ≥ ~5; a 0.68–0.77 factor predicts ~4–5 at most, and the real gap is between `B` and `K`.
+- ❌ **The §1 hit-number model doesn't fit either** (on listed values): hit 2 `B` = 15 of 20 = **75%** ✓ matches the 75% candidate, but hit 3 `A` 7 → 6 and hit 4 `K` 20 → 17 are far above 65%/60%.
+- ⚠️ **Alone readings disagree with the listed values:** `22B` reads 22 (listed 20), `22BAK` reads 22/6/22 (listed 20/7/20). Either the listing is off, or something (counter hit?) boosted the alone runs. `22BA` is also listed inconsistently (10,7 vs 20,7). Worth re-reading `22B` alone on a confirmed normal hit.
+
+### Hypotheses (2026-11-26) — ❓ untested
+
+| Hypothesis | Fits | Against | Test |
+|---|---|---|---|
+| **H1. Per-hit minimum-damage floor.** Each hit keeps at least a share of its raw value; small hits like `A` (7) sit on the floor and barely scale | `A` unscaled while `B`/`K` scale | `K` (0.77) vs `B` (0.68) still unexplained | `66B > 66B > 22BAK` impossible; use a longer combo ending in `22BAK` — if `A` stays +6 while `B`/`K` drop further → H1 |
+| **H2. `22BAK` already scales itself when done alone**, so the "alone" numbers aren't raw | Explains odd ratios without new rules | Alone readings are *above* listed, not below | ❌ Can't isolate `A`/`K` (not standalone moves) |
+| **H3. Scaling is capped** (stops falling after N hits / some %) | `K` (hit 4) less scaled than `B` (hit 2) would fit a cap reached early | Needs a long combo | 5+ move combo: does the added ÷ listed ratio level off? |
+| **H4. Something partway through the string resets/changes scaling** (e.g. `K` treated as a new move) | `K` recovers to 0.77 | Least likely; no mechanism known | — |
+
+### Cross-check with §1 / §1c (2026-11-26)
+- **Cap (H3) unlikely as the explanation.** Ivy §1c ratios keep falling to ~30–50% by the 4th–6th move, so any cap is ≤ ~30% and can't explain `K` keeping 77–85% on hit 4. (§1c openers are LH — not a clean comparison.)
+- **Per-move scaling was never excluded by §1.** One factor on the follow-up *move's total*, floored, fits all three Xianghua combos exactly at **68.6–69.3%** (refit 2026-11-26), just like per-hit 75/65 does. But Sophitia's `22BAK` scales at 76–81%, not 69%.
+- **Per-hit (§1) fits Sophitia's hit 2 only:** `22B` 75% of listed ✓; hits 3–4 at 85–86% ✗ (model says 60–65%).
+
+### ⭐ Working theory — scaling is set by the starter (2026-11-26) ❓
+Each starter/launcher carries its own scaling rate, then it decays per move, with situational modifiers on top (LH exempt, airborne/counter bonuses). This would explain the "case-by-case" feel.
+- 📚 Dustloop: Azwel `3B` has built-in scaling (other moves 50%, own string 66%).
+- 📚 Sophitia sheet, same ender `TAS B > 44B` (listed 35 + 30 = 65) after three starters:
+
+| Starter (listed) | 📚 Total | Ender added | ÷ 65 |
+|---|---|---|---|
+| `3B` (22) | 59 | 37 | **57%** |
+| `66B` (26) | 68 | 42 | **65%** |
+| `66K` (16) | 59 | 43 | **66%** |
+
+`3B` scales the same ender harder — fits "starter sets the rate". Xianghua's §1 starter was also `3B` (69%); Sophitia `66B > 22BAK` 76–81%.
+- ⭐ **Test:** measure `3B` / `66B` / `66K > TAS B > 44B` myself, reading the counter after each move. Same ender, three starters: if the ender's added damage differs by starter → starter-dependent scaling.
+
+### Tests (→ Q103) — ✅ closed 2026-11-26: superseded by §1e; lab combo damage directly instead
+1. ~~Raw damage of `A` / `K` alone~~ — impossible (only exist inside the string).
+2. ~~`66B > 66B > 22BAK`~~ — impossible.
+3. ⭐ Check whether training mode shows **per-hit** damage, so the added values aren't differences of rounded totals.
+4. ⭐ **Cap test:** a 5+ move combo; read the counter after each move and look for the per-move ratio levelling off.
+
+## 1e. Game code leads (2026-11-26) — 📚 [SC6ModdingDocs](https://github.com/FottenSC/SC6ModdingDocs)
+
+Details and addresses: `99-data-sources.md` → SC6ModdingDocs.
+- **Base damage is per move cell, not per hit.** The game reads one `nBaseDamage` per move segment. A per-move rule (one factor for a whole follow-up, ~69% for Xianghua §1) is plausible at the code level.
+- **A cap likely exists.** The per-hit damage event has an `is_limited` flag ("combo-scaling cap reached"). Doesn't rescue H3 for `22BAK` (§1d cross-check), but means long combos should level off somewhere.
+- **The game knows per-hit damage** (`FLuxDamageInfo.damage`). Reading it would remove the rounding noise in every table above.
+- ⭐ **Next:** decompile only `LuxBattle_ApplyDamageFromPendingHit @ 0x1402FF620` (Ghidra headless, one function). Look for: what sets the multiplier (starter? hit count? move count?), the cap value, LH / counter / airborne terms, rounding. Then re-check §1, §1c, §1d against it.
+
+### ✅ Decompiled 2026-11-26 (Ghidra 12.2 headless, no auto-analysis; output deleted afterwards)
+Per hit, on the **defender**: `damage = base × M`, where
+
+```
+acc  = max(0.1, acc_prev + pending)          # chara+0x3F8, reset to 1.0 at combo start
+M    = Guts(HP) × acc × T[n-1] × extras       # T clamps at index 19
+T    = 1.0, 0.8, 0.7, 0.6, 0.5, 0.5, 0.5 …    # @0x143E848C0, 20 floats
+```
+- **`T` is the hit/step table** (n = defender `short @ +0x1B3E`). **Cap = 0.5 from step 5 on** → H3 is real, but at 50%.
+  - ❓ **Not found: what `n` counts** (hits? moves?). Only 3 reads of `+0x1B3E` in the exe; the writer uses another addressing form. This is the one fact that decides T2 (per move).
+- **`acc` = running per-move scaling.** Each move cell carries its own value (`cell short +0x40` ÷ 100; the docs' `FLuxMoveBankCell`). It's stored as *pending* and **added on the next hit**, never on the move's own hit. → **"The starter sets the rate" is literally how it works**: the starter's value scales everything after it. Floor 0.1. Extra pending slots (`+0x40C/+0x410`, under some state flag) exist.
+  - Values live in each character's move data (pak bytecode), not in the exe → can't list per move without a move-data dumper.
+- **Guts**: `HP ratio` thresholds (0.1 / … ) → per §3. A second skill/equipment reduction (Creation/Libra only) applies after.
+- **Extras**: ×1.2 when one side's state `+0x3558` = 1 and the other's = 2 (likely **counter hit** — matches 📚 Dustloop +20%); another ×1.2 on a state match; a random % "critical" (Libra/Creation skills, `is_critical`); ×4.0 under a global flag (mode/debug).
+- **No rounding in this step**: damage and HP are floats → readouts are rounded totals of fractional damage. **Explains the 90-vs-91 spread (§1c T1)** and why "added" values are ±1.
+
+**Fit check** (assume `n` counts hits, no counter hit):
+- §1d `66B > 22B`: `T[1]` = 0.8 → `acc` ≈ 0.94 ⇒ `66B` scaling value ≈ −6. Hits 3–4 (`A` 0.86, `K` 0.85 of listed) are **above** `T[2]` 0.7 / `T[3]` 0.6 → per-hit `n` would need `acc` > 1. That suggests **`n` counts moves** (all of `22BAK` at `T[1]` 0.8, `acc` ≈ 0.94–1.06), or listed per-hit values are off (alone readings disagree, §1d).
+- §1 Xianghua: one factor ~69% for the 2nd move = `T[1]` 0.8 × `acc` ≈ 0.86 ⇒ `3B` scaling value ≈ −14. Consistent with per-move.
+- Ivy §1c (LH): falls to ~30–50% by moves 4–6 = 0.5–0.6 × `acc` ✓.
+- 🎯 **Working rule:** 2nd move ×0.8, 3rd ×0.7, 4th ×0.6, 5th+ ×0.5, all × the starter's own factor (≈0.85–0.95). ❓ lab-check with the Q103 starter test.
+
+---
+
 ## 2. Things that BREAK the model
 
 | Effect | What it does |

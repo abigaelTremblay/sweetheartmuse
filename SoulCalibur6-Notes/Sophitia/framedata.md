@@ -368,27 +368,30 @@ No prefix = **usable from neutral standing**. Anything else is gated.
 
 ## Branch points (2+ follow-ups)
 
-> Children are options chosen **before** the next input, not a guaranteed sequence. Same prefix only.
+> **On paper** = every listed follow-up, including slide (lowercase) and hold `( )` variants: what the devs built off this node.
+> **Gameplay** = follow-ups you can still decide on *after* the parent starts (same-case input, no slide/hold). Slides and holds must be committed from the first press.
+> Sorted by on-paper count. Same stance prefix only. Lab-merged duplicates count once.
 
-| Node | Children (Lvl i Blk/Hit) | n |
-|---|---|---|
-| `8B+K` | `8B+KA` MML 30 -16/KND · `8B+KB` MMM 30 2/KND · `8B+KK` MMM 30 -20/KND | 3 |
-| `2B` | `2BB` MM 16 -20/10 · `2BK` MH 16 -12/10 | 2 |
-| `2BB` | `2BB4` MM 16 /KND · `2BBB` MM 16 /LNC | 2 |
-| `4(A)` | `4(A)AAA` HLML 38 -16/KND · `4(A)B` HM 38 -12/KND | 2 |
-| `4A` | `4AA` HL 18 -16/KND · `4AB` HM 18 -12/KND | 2 |
-| `4A+G` | `4A+GA` H 18 KND/KND · `4A+G4A` H 18 KND/KND | 2 |
-| `6B` | `6BA` MM 20 -12/10 · `6BB` MM 20 -8/4 | 2 |
-| `A` | `AA` HH 12 -8/2 · `AK` HL 12 -14/0 | 2 |
-| `B` | `BB` MM 14 -8/2 · `BK` MH 14 -6/2 | 2 |
-| `B+KB` | `B+KB4` MM  /KND · `B+KBB` MM  /LNC | 2 |
-| `FC B` | `FC BB` MM 16 -20/KND · `FC BK` MH 16 -12/10 | 2 |
-| `SC 2BB` | `SC 2BB4` MM 16 /KND · `SC 2BBB` MM 16 /LNC | 2 |
-| `SC AS B` | `SC AS B4` M 14 /KND · `SC AS BB` M 14 /LNC | 2 |
-| `SC B+KB` | `SC B+KB4` MM  /KND · `SC B+KBB` MM  /LNC | 2 |
-| `SC TAS B` | `SC TAS B4` M 16 /KND · `SC TAS BB` M 16 /KND | 2 |
-| `TAS A` | `TAS AA` ML 18 -12/6 · `TAS AB` MM 20 4/KND | 2 |
-| `TAS B` | `TAS B4` M 16 /KND · `TAS BB` M 16 /KND | 2 |
+| Node | On paper (Lvl i Blk/Hit) | n | Gameplay | n |
+|---|---|---|---|---|
+| `8B+K` | `8B+KA` MML 30 -16/KND · `8B+KB` MMM 30 2/KND · `8B+KK` MMM 30 -20/KND | 3 | `8B+KA` · `8B+KB` · `8B+KK` | 3 |
+| `6B` | `6BA` MM 20 -12/10 · `6bA` M 44 -12/4 · `6BB` MM 20 -8/4 | 3 | `6BA` · `6BB` | 2 |
+| `2B` | `2BB` MM 16 -20/10 · `2BK` MH 16 -12/10 | 2 | `2BB` · `2BK` | 2 |
+| `2BB` | `2BB4` MM 16 /KND · `2BBB` MM 16 /LNC | 2 | `2BB4` · `2BBB` | 2 |
+| `4(A)` | `4(A)AAA` HLML 38 -16/KND · `4(A)B` HM 38 -12/KND | 2 | `4(A)AAA` · `4(A)B` | 2 |
+| `4A` | `4AA` HL 18 -16/KND · `4AB` HM 18 -12/KND | 2 | `4AA` · `4AB` | 2 |
+| `A` | `AA` HH 12 -8/2 · `AK` HL 12 -14/0 | 2 | `AA` · `AK` | 2 |
+| `B` | `BB` MM 14 -8/2 · `BK` MH 14 -6/2 | 2 | `BB` · `BK` | 2 |
+| `B+KB` | `B+KB4` MM  /KND · `B+KBB` MM  /LNC | 2 | `B+KB4` · `B+KBB` | 2 |
+| `FC B` | `FC BB` MM 16 -20/KND · `FC BK` MH 16 -12/10 | 2 | `FC BB` · `FC BK` | 2 |
+| `SC 2BB` | `SC 2BB4` MM 16 /KND · `SC 2BBB` MM 16 /LNC | 2 | `SC 2BB4` · `SC 2BBB` | 2 |
+| `SC AS B` | `SC AS B4` M 14 /KND · `SC AS BB` M 14 /LNC | 2 | `SC AS B4` · `SC AS BB` | 2 |
+| `SC B+KB` | `SC B+KB4` MM  /KND · `SC B+KBB` MM  /LNC | 2 | `SC B+KB4` · `SC B+KBB` | 2 |
+| `SC TAS B` | `SC TAS B4` M 16 /KND · `SC TAS BB` M 16 /KND | 2 | `SC TAS B4` · `SC TAS BB` | 2 |
+| `TAS A` | `TAS AA` ML 18 -12/6 · `TAS AB` MM 20 4/KND | 2 | `TAS AA` · `TAS AB` | 2 |
+| `TAS B` | `TAS B4` M 16 /KND · `TAS BB` M 16 /KND | 2 | `TAS B4` · `TAS BB` | 2 |
+| `11A` | `11AA` LM 26 -14/KND · `11A(A)` LM 26 KND/KND | 2 | `11AA` | 1 |
+| `4A+G` | `4A+GA` H 18 KND/KND · `4A+G4A` H 18 KND/KND | 2 | `4A+GA` | 1 |
 
 ## Plus or neutral on BLOCK  (20)
 
@@ -845,4 +848,13 @@ No prefix = **usable from neutral standing**. Anything else is gated.
 
 | Date | Input | Raw says | Lab says |
 |---|---|---|---|
-| — | — | — | _no lab time yet_ |
+| 2026-11-27 | `6B` | GI 8-15 vs M verticals, TC 8-26 | ✅ Beats high jabs (TC) and verticals (GI). Loses only to mid/low horizontals. Usable at −2/−4: protection from f8 beats their i10–12 |
+| 2026-11-27 | `6BA` | CH `210` | ⚑ F4 typo, likely **10** (felt the same as NH). Not NC: 6B is −2 on hit, A blockable. CH combo only (6B +4 CH) |
+| 2026-11-27 | `6BA > 2BK` | 📚 used in routes | ❌ Doesn't combo, even on CH: pushback whiffs 2B in neutral; at the wall they block between (even an i12 `A`). Only after a stun / wall splat |
+| 2026-11-27 | `6bA` | i44, Blk −12, Hit +4 | ✅ Shield bash cancelled: GI kept, only the A slash hits → i44. A hit **stuns** (not in data): `6bA > 2BK` is a true combo with LH |
+| 2026-11-27 | `2BK` | [LH] from back | ✅ LH after 2–3 steps around them at close range; if you're past halfway behind, `2B` turns them the rest |
+| 2026-11-27 | `AS B` | −6 hit / KND CH | ✅ Tip = plain −6 on hit. Close (sword pierces through, apology voice line) = stun → KND, NH damage. `AS:B` JF = +6 dmg |
+| 2026-11-27 | `TAS B` | STN | ✅ Both tip and full impale stun; tip recovers a few frames faster. No JF on the first hit |
+| 2026-11-27 | `66A+G` / `4A+GA` | [LH] after 4+ GIs | ✅ **4 GIs** (not 5 📚). Consumed on use. `4A+GA` = `4A+G4A` (same animation) |
+| 2026-11-27 | `A+G(2)` | KND | ✅ KND, but nothing combos after (`3K` tried vs Sophitia, Ivy, Astaroth). SA untested |
+| 2026-11-27 | `66B` vs `3B` / `66K` | −3 vs −14 blk | ✅ 66B is the most lenient launcher (faster recovery → more time, opponent higher). `3B`/`66K > TAS B` is hard |

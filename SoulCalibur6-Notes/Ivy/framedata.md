@@ -385,6 +385,22 @@ pushback · **range** · tracking · recovery · sidestep data · Lethal Hit con
 
 # PART 3 — DERIVED INDEXES
 
+## Branch points (2+ follow-ups)
+
+> **On paper** = every listed follow-up, including slide (lowercase) and hold `( )` variants: what the devs built off this node.
+> **Gameplay** = follow-ups you can still decide on *after* the parent starts (same-case input, no slide/hold). Slides and holds must be committed from the first press.
+> Sorted by on-paper count. Same stance prefix only. Lab-merged duplicates count once.
+
+| Node | On paper (Lvl i Blk/Hit) | n | Gameplay | n |
+|---|---|---|---|---|
+| `A` | `(A)6` H 22 0/12 · `AA` H 12 -12/2 · `AK` HM 12 -8/6 · `A4` HH 16 -6/2 · `a6` H 22 -8/2 | 5 | `AA` · `AK` · `A4` | 3 |
+| `6B` | `6B(A)` MH 18 4/8 · `6b8` H 12 -20/-10 · `6BA` MH 18 -4/0 · `6BB` MM 18 -8/6 | 4 | `6BA` · `6BB` | 2 |
+| `B` | `BB` MM 16 -10/-4 · `b6` M 20 -8/4 · `bA` H 22 -8/KND · `b(A)` HM 26 -10/6 | 4 | `BB` | 1 |
+| `6A` | `6AA` HMH 16 -4/6 · `6AK` HH 16 2/6 | 2 | `6AA` · `6AK` | 2 |
+| `6K` | `6K(B)` MH 16 KND/KND · `6KB` MH 16 4/KND | 2 | `6KB` | 1 |
+| `8A+B` | `8A+B(B)` MMMM 22 -20/KND · `8A+BB` MM 22 -24/KND | 2 | `8A+BB` | 1 |
+| `BB` | `BB(B)` MMM 16 6/KND · `BBB` MMM 16 -10/-4 | 2 | `BBB` | 1 |
+
 ## ⭐ ALL THROWS (the grappler identity)
 
 > Throws are **escapable by direction only** — the input direction must be matched.

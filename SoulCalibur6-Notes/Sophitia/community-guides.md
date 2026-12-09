@@ -42,7 +42,7 @@ Sheet/wiki claims cross-checked against 📊. No lab data yet, so no verdicts �
 
 | Topic | 📊 framedata | 📚 Sheet / wiki | Verdict |
 |---|---|---|---|
-| `66A+G` / `4A+G` Heaven's Arch / Heaven to Hell LH | "[LH] after **4+** successful GIs" | Lethal Hits tab: after **5** GIs, aGIs (`6A+B`, `6A`, `6B`) count, not in a row, **charges persist between rounds**, consumed on use | ⚑ 4 vs 5 → ❓ count it in the lab |
+| `66A+G` / `4A+G` Heaven's Arch / Heaven to Hell LH | "[LH] after **4+** successful GIs" | Lethal Hits tab: after **5** GIs, aGIs (`6A+B`, `6A`, `6B`) count, not in a row, **charges persist between rounds**, consumed on use | ⚑ 4 vs 5 → ✅ **4** (lab 2026-11-27) |
 | `44B` Guardian Upper LH | "[LH] post GI" | "after your successful **level 3** GI" | ⚑ compatible, sheet narrower. Lv3 = GI'd a light (1–20 dmg) attack or a throw |
 | `1(K)` Tornado Low Kick LH | i**36**, LH after opponent **misses** a GI | Lethal Hits tab IMP **20**, "maximally delayed 1K hitting enemy after his GI"; Intro example says i36 | ⚑ IMP 20 looks like the uncharged `1K` value. Use 36 |
 | `AS K` LH | "[LH] versus H attacks except [TH]" | LH tab: "dodge high horizontal (**not throw**)"; wall-combo note: "dodge high horizontal **or throw**" | ⚑ sheet contradicts itself; 📊 sides with "not throw" |
@@ -54,7 +54,7 @@ Sheet/wiki claims cross-checked against 📊. No lab data yet, so no verdicts �
 | `2K` | -14 / **-4** | Notes: "2K is -2 on hit" | ⚑ minor |
 | `66B` | i**23**, **-3**, LNC | Moves adv.: i24 -2 · Overview: "safe on block" | ⚑ minor; safe either way |
 | `66A` | i18, -12 / +6 | Overview: "not safe… worst is AA (i12)"; Strategy (📖): "hitting with 66A gives a chance of breaking your foe's guard" | ⚑ GD 4 — the Style Lesson line is likely about the follow-up throw, not guard crush |
-| `66A` → throw on block | — | Notes: on **block** (sheet says "on hit if they block"), side throw connects vs 2B, Astaroth, Cervantes, Groh, Kilik, Mitsurugi, **Nightmare**, Talim, Yoshimitsu, Zasalamel; front throw vs Raphael, Tira; **not** vs Amy, **Azwel**, Geralt, **Ivy**, Maxi, Mina, Siegfried, Sophitia, Taki, Voldo, Xianghua | ⚑ wording ambiguous ("on hit if they block"); -12 on block makes a guaranteed throw impossible → read as "on hit" ❓ |
+| `66A` → throw **if they block after `66A` hits** | — | Notes: `66A` hits (+6), then if they hold guard, side throw connects vs 2B, Astaroth, Cervantes, Groh, Kilik, Mitsurugi, **Nightmare**, Talim, Yoshimitsu, Zasalamel; front throw vs Raphael, Tira; **not** vs Amy, **Azwel**, Geralt, **Ivy**, Maxi, Mina, Siegfried, Sophitia, Taki, Voldo, Xianghua | ~~⚑ wording ambiguous ("on hit if they block"); -12 on block makes a guaranteed throw impossible → read as "on hit" ❓~~ Reading (2026-11-25): "on hit, **then** they block" — a throw-vs-guard mixup at +6, **not guaranteed** (their i12 jab beats the i18 throw) ❓ |
 | `4K` → `66A+G` | `4K` +8 on hit, opponent turned | Overview: throw "guaranteed (timing tight)"; Traps tab: `4K > 66A+G` is a **frame trap** (+8); Notes: "if they press, you grab before it connects because they're back turned" | ⚑ guaranteed vs frame trap ❓ |
 | `A+G(2)` → `3K` | `A+G(2)` = separate row, 35 dmg, KND | Notes + Overview: after `A+G(2)`, `3K` follow-up works on everyone except Sophitia, Talim, Tira | ❓ untested, character-specific |
 | `6BA` | Hit **10**, CH **"210"** | Combos: `6bA > 2BK` starters | ⚑ F4 typo in the CH cell |
@@ -225,6 +225,24 @@ Full per-move punish tables live in the sheet. Short extracts:
 | `44A` CH | `TAS B, TAS B` | 67 | |
 
 ---
+
+## Key-moves guide digest (pasted 2026-11-27, author/date unknown)
+
+> 📚 Only what **adds to** the framedata / sections above. Matching claims omitted. ⚑ = conflicts with 📊.
+
+| Move | New info |
+|---|---|
+| `66A` | Turns the opponent slightly → sets up her 70-dmg side throw at +6. Loses to RE (long recovery); no CH reward. Good vs high-reliant opponents. |
+| `1K` / `1(K)` | `1K` CH knockdown is comboable; -2 on hit close/mid, -6 at tip (reverse mixup chance). `1(K)` safe; you can step **some** REs after it (not to all sides) → "perfect anti-RE / anti-GI move". |
+| `66B` | "Maybe the fastest move-level-3 launcher in the game". Safe vs GI; you can **block RE** after it (escapes the RE minigame). Huge range, hits grounded, catches rolls to her left. ~70 dmg. Only **9% guard damage**. |
+| `TAS B` | **-16 on block at tip** (-14 close). LH vs any whiffed A horizontal → up to 80 dmg. `TAS BB` RO + wall splat. **SC `TAS B`: fully safe, more range, shorter recovery** (safer on whiff). |
+| `FC 1K` | +2 on hit → she moves first; nothing special on CH. |
+| `4A+B` / `44A+B` | Hits grounded, can RO, ~80 dmg after LH. 2-hit string → beats armor that doesn't GI the 2nd hit (e.g. Astaroth). Weaknesses: very unsafe on whiff; **1st hit is a level-1 vertical** → GI-able. SC: `SC 4A+BB` beats RE; `SC 4A+B(B)` beats **RI**. |
+| `AS A+B` | Tracks reliably at mid/far; good vs stance characters. **SC `AS A+B`: +2 on block, beats RE, 70+ dmg on normal hit.** Doesn't hit rolling opponents; loses to RI. |
+| `TAS AA` / `TAS AB` | CH stun → 70–85 dmg. Beats ~50% of REs. Variations: `TAS A`, `AA`, `A~A` (delayed), `AB` — mixing them is the point. Some characters **OS all of them** (Kilik 3K, Yoshimitsu A+K). ⚑ `TAS AB` "+2 on block" vs 📊 +4. |
+| `KK` | Best standing i12 punisher; safe vs RE. **Does not jail** → 2nd K is GI-able and can whiff at range, but it's her only fast string that hits people who duck after blocking the 1st hit (`AA`/`BB` jail; `BK` ends high). |
+| `AS B` | Best post-GI option; combo filler after stuns (`8A+B`, `4(A)`, `TAS AA`, wall stun). -20 but **very short block-stun** → hard to punish on reaction. |
+| Honorable | `TAS K` safe vs GI/RE, plus on block · `BK` i14, safe vs RE · `4K` anti-step, short TC · `6K` CH fishing · `22B` whiff punish / OS, RO potential · `4B` wake-up mid, safe vs RE · `AS AA` her fastest TC mid horizontal, OS tool, **beats armor that absorbs ≤ 20 dmg**. |
 
 ## Sheet tables (verbatim)
 

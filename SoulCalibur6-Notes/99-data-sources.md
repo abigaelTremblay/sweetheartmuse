@@ -185,6 +185,15 @@ Differences:
 Used for: scaling model comparison (`08-damage-model.md` §1b), throw heights (Q40), Resist Impact input (Q21), GI advantage, counter multipliers.
 Treat every value as 📚 until labbed.
 
+## SC6ModdingDocs — reverse-engineered game code (📚, added 2026-11-26)
+
+`https://github.com/FottenSC/SC6ModdingDocs`: community docs mapping `SoulcaliburVI.exe` (Ghidra; addresses relative to image base `0x140000000`). **Combo scaling is not documented there**, but it narrows where it lives:
+- `LuxBattleChara_ProcessHit @ 0x140342780` adds the move cell's `nBaseDamage` (one value per move cell, `FLuxMoveBankCell +0x3A`). Base damage is stored per **cell** (move segment), not per hit — fits per-move scaling.
+- ⭐ `LuxBattle_ApplyDamageFromPendingHit @ 0x1402FF620`: runs after ProcessHit; most likely place scaling / LH / counter multipliers are applied. **Decompile target** (→ `08-damage-model.md` §1e).
+- `FLuxDamageInfo` (HUD/network hit event, `docs/sc6/move-system.md`): `damage` (this hit), `total_damage`, `is_critical`, **`is_limited` — labelled "combo-scaling cap reached"** (may be the author's reading of the name). Hooking it would give per-hit damage live.
+- Local: game exe at `C:\Program Files (x86)\Steam\steamapps\common\SoulcaliburVI\SoulcaliburVI\Binaries\Win64\SoulcaliburVI.exe` (71.7 MB); Java 21 installed, Ghidra not. Personal, non-commercial research only; delete decompiled output afterwards.
+- ✅ 2026-11-26: decompiled once (Ghidra 12.2 needs JDK 25; workspace path must not contain `.copilot` — Ghidra rejects path elements starting with `.`). Results in `08-damage-model.md` §1e; Ghidra, JDK, exe copy and output deleted. Redo: import with `-noanalysis`, decompile by address; ~2 min.
+
 ## Xianghua community guides (📚, added 2026-10-14)
 
 - **Jacky15x "SOULCALIBUR VI Season 2 Xianghua Guide"** — Google Doc `16eqnLIvw1QiJ9a3Ru4ZwkcyDiJYyQESaen2-U4Q3wSE`.
